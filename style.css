@@ -4,6 +4,13 @@
     font-family:'Poppins', sans-serif;
     box-sizing:border-box;
 }
+.heading{
+    color:#93c3f0;
+    text-align: center;
+    margin-top:30px;
+    font-family:'Gill Sans';
+    line-height: 45px;
+}
 body{
     background: #222;
 }
